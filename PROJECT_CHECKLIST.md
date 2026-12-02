@@ -1,0 +1,29 @@
+# ARTH Assignment Checklist
+
+- [x] FastAPI backend
+- [x] React frontend
+- [x] PostgreSQL
+- [x] SQLAlchemy
+- [x] Alembic
+- [x] JWT authentication
+- [x] Secure password hashing
+- [x] Logout endpoint
+- [x] Project CRUD
+- [x] Project member add/remove/list
+- [x] Task CRUD
+- [x] Task search
+- [x] Status filtering
+- [x] Priority filtering
+- [x] Pagination
+- [x] Centralized PBAC
+- [x] Dashboard statistics
+- [x] Responsive UI
+- [x] Loading/empty/error states
+- [x] Swagger/OpenAPI
+- [x] Pytest
+- [x] Dockerfile
+- [x] Docker Compose
+- [x] Persistent PostgreSQL volume
+- [x] .env.example
+- [x] GitHub Actions CI
+- [x] README
